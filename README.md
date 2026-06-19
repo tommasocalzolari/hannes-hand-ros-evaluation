@@ -6,7 +6,7 @@ This bachelor thesis investigates the low-level control strategies of the Hannes
 
 Position, speed, and current control were evaluated through repeatable motion and grasping tests. The results show that **position control provides the best compromise between precision, responsiveness, and object adaptation**. Speed control produces smooth motion but oscillates around the requested velocity and cannot adapt its current to the object. Current control is the most energy-efficient, but it does not provide enough motion control for reliable grasping.
 
-<table>
+<table align="center">
   <tr>
     <td align="center" width="50%">
       <img src="media/demos/ball_grasp.gif" width="220" alt="Mounted Hannes hand grasping a soft ball"><br>
@@ -25,7 +25,7 @@ Hannes was developed through collaboration between IIT and INAIL as a high-perfo
 
 The hand studied in this thesis was provided to the University of Bologna's Laboratory of Automation and Robotics through its collaboration with INAIL's Prosthetics Center in Budrio.
 
-<table>
+<table align="center">
   <tr>
     <td align="center" width="50%"><img src="media/figures/hannes1.png" width="200" alt="Front view of the Hannes hand"></td>
     <td align="center" width="50%"><img src="media/figures/hannes2.png" width="200" alt="Rear view of the Hannes hand"></td>
