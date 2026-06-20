@@ -139,7 +139,7 @@ Plotting and inspection scripts are under [`src/analysis/`](src/analysis/). The 
 .
 ├── src/                    # ROS package and Python analysis code
 ├── data/                   # Experimental, comparison, and development datasets
-├── results/                # Final and exploratory plots
+├── results/                # Final and exploratory plots 
 ├── media/                  # Demo GIFs, setup figures, and grasping images
 ├── infrastructure/docker/  # ROS Noetic development container
 ├── references/             # Papers and Hannes interface manual
